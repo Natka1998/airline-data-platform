@@ -57,8 +57,8 @@ The dashboard enables analysis of:
 
 ### Airline Performance
 
-![Airline Performance](airline-performance.webp)
+![Airline Performance](airline-performance.png)
 
 ### Airport Performance
 
-![Airport Performance](airport-performance.webp)
+![Airport Performance](airport-performance.png)
