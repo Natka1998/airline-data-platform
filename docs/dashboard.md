@@ -52,3 +52,13 @@ The dashboard enables analysis of:
 - Daily arrival delay patterns
 - Airport traffic volumes
 - Airports experiencing the highest average arrival delays
+
+## 5. Dashboard Screenshots
+
+### Airline Performance
+
+![Airline Performance](airline-performance.webp)
+
+### Airport Performance
+
+![Airport Performance](airport-performance.webp)
