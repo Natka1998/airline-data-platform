@@ -35,13 +35,17 @@ The arrival delay ranking includes airports with at least 1,000 arrivals to ensu
 
 ## 3. Data Sources
 
-The dashboard uses analytical datasets from the Gold layer:
+The dashboard uses three Gold Delta tables:
 
-- airline_performance_gold
-- airport_performance_gold
-- daily_flight_performance_gold
-- top10_airport_departures
-- top10_airport_delay
+- `airline_performance_gold`
+- `airport_performance_gold`
+- `daily_flight_performance_gold`
+
+It also uses two dashboard-level SQL datasets derived from `airport_performance_gold`:
+
+- `top10_airport_departures`
+- `top10_airport_delay`
+
 
 ## 4. Business Insights
 
