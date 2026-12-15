@@ -234,3 +234,5 @@ SELECT
     SUM(cancelled_flights) AS cancelled_flights,
     SUM(diverted_flights) AS diverted_flights
 FROM workspace.airline.daily_flight_performance_gold;
+
+-- SQL analytics and Gold layer aggregations.
